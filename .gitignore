@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+*.deb
+
+# Build outputs
+dist/
+build/
+target/
+e2e-screenshots/
+e2e-test-report.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# opencode configuration
+opencode.json
+opencode.jsonc
+.opencode/
+.agents/
